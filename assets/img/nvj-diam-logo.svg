@@ -1,0 +1,13 @@
+<svg width="640" height="250" viewBox="0 0 640 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">NVJ Diam logo</title>
+<desc id="desc">Minimal diamond icon above widely spaced NVJ DIAM wordmark.</desc>
+<g stroke="#101010" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M238 54H402L458 100L320 188L182 100L238 54Z"/>
+  <path d="M182 100H458"/>
+  <path d="M238 54L286 100L320 188L354 100L402 54"/>
+  <path d="M286 100L320 54L354 100"/>
+  <path d="M238 54L286 100"/>
+  <path d="M402 54L354 100"/>
+</g>
+<text x="320" y="230" text-anchor="middle" font-family="'GFS Didot', 'Didot', 'Bodoni 72', 'Times New Roman', serif" font-size="58" font-weight="400" letter-spacing="22" fill="#101010">NVJ DIAM</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg width="920" height="580" viewBox="0 0 920 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="920" height="580" fill="#F8F6F1"/>
+<defs>
+  <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(550 255) rotate(35) scale(360 180)">
+    <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE8DE"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity="0.12"/></filter>
+</defs>
+<ellipse cx="560" cy="280" rx="350" ry="180" fill="url(#g)"/>
+<g stroke="#161616" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+  <path d="M545 175H675L720 215L610 285L500 215L545 175Z" fill="#fff" fill-opacity="0.62"/>
+  <path d="M500 215H720M545 175L585 215L610 285L635 215L675 175M585 215L610 175L635 215"/>
+</g>
+<g transform="translate(235 305) rotate(-6)" stroke="#161616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+  <path d="M55 0H140L170 32L98 88L28 32L55 0Z" fill="#fff" fill-opacity="0.7"/>
+  <path d="M28 32H170M55 0L80 32L98 88L118 32L140 0M80 32L98 0L118 32"/>
+</g>
+<g transform="translate(690 340) rotate(9)" stroke="#161616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+  <path d="M35 0H96L122 27L66 72L10 27L35 0Z" fill="#fff" fill-opacity="0.68"/>
+  <path d="M10 27H122M35 0L54 27L66 72L81 27L96 0M54 27L66 0L81 27"/>
+</g>
+<path d="M590 110C697 120 762 152 805 198" stroke="#BBB0A1" stroke-width="1"/>
+<path d="M200 420C360 477 560 485 740 426" stroke="#BBB0A1" stroke-width="1"/>
+</svg>
